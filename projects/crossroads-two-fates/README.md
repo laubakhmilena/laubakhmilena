@@ -1,5 +1,8 @@
 # Crossroads: Two Fates
 
+![Главное меню запущенной тестовой сборки Unity](screenshots/01-unity-menu.webp)
+
+
 Сказочная игра по мотивам русских народных сказок. Игрок попадает в лес, делает выбор у развилки и встречает Ивана, Волка и Бабу-ягу. Текущая работа ограничена первой главой.
 
 | Уже есть | В разработке |
@@ -8,6 +11,6 @@
 
 **Инструменты:** Blender для моделей и анимации, Unity для сцены и сборок. Промосайт — HTML/CSS/JavaScript и отдельная серверная версия на PHP/SQLite.
 
-[Исходники промосайта и запуск](https://github.com/laubakhmilena/crossroads-two-fates#readme) · [Портфолио моделей Blender](https://github.com/laubakhmilena/Blender#readme)
+[Открыть промосайт](https://laubakhmilena.github.io/crossroads-two-fates/) · [Исходники сайта](https://github.com/laubakhmilena/crossroads-two-fates#readme) · [Портфолио моделей Blender](https://github.com/laubakhmilena/Blender#readme)
 
 Промосайт не является игровой демоверсией. Публичная Unity-сборка не подтверждена.
