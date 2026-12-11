@@ -32,6 +32,28 @@
 
 В README игр есть скриншоты из запущенных сборок, инструкции по запуску и статус публикации.
 
+### Скриншоты из запущенных сборок
+
+<a href="https://github.com/laubakhmilena/tic-tac-toe-chaos#readme"><img width="46%" src="https://raw.githubusercontent.com/laubakhmilena/tic-tac-toe-chaos/main/python_qa_project/screenshots/home.png" alt="Крестики Нолики Хаос — стартовый экран"></a>
+<a href="https://github.com/laubakhmilena/detective-sudoku#readme"><img width="46%" src="https://raw.githubusercontent.com/laubakhmilena/detective-sudoku/main/docs/screenshots/gameplay.webp" alt="Детективное судоку — игровое поле"></a>
+
+<details>
+<summary>Остальные игры</summary>
+
+<a href="https://github.com/laubakhmilena/Sudoku_without_haste#readme"><img width="46%" src="https://raw.githubusercontent.com/laubakhmilena/Sudoku_without_haste/main/QA/evidence/BVT-001_initial_menu.png" alt="Судоку без спешки — стартовый экран"></a>
+
+<a href="https://github.com/laubakhmilena/Krestik-nolik-new-era#readme"><img width="46%" src="https://raw.githubusercontent.com/laubakhmilena/Krestik-nolik-new-era/main/docs/screenshots/start.webp" alt="Крестики-нолики: Новая Эра — стартовый экран"></a>
+
+<a href="https://github.com/laubakhmilena/JezzBall#readme"><img width="46%" src="https://raw.githubusercontent.com/laubakhmilena/JezzBall/main/docs/screenshots/start.webp" alt="JezzBall — стартовый экран"></a>
+
+<a href="https://github.com/laubakhmilena/Clicker2.0#readme"><img width="46%" src="https://raw.githubusercontent.com/laubakhmilena/Clicker2.0/main/docs/screenshots/start.webp" alt="Clicker 2.0 — стартовый экран"></a>
+
+<a href="https://github.com/laubakhmilena/RoboClicker#readme"><img width="46%" src="https://raw.githubusercontent.com/laubakhmilena/RoboClicker/main/docs/screenshots/start.webp" alt="RoboClicker — стартовый экран"></a>
+
+<a href="https://github.com/laubakhmilena/Vacuum_cleaner#readme"><img width="46%" src="https://raw.githubusercontent.com/laubakhmilena/Vacuum_cleaner/main/screenshots/menu-mobile-320x430.png" alt="Пылесос Пыслей — мобильное меню"></a>
+
+</details>
+
 ## Тестирование и инструменты
 
 **Разработка и графика:** JavaScript, HTML, CSS, Canvas, Git/GitHub, Blender, Unity.  
