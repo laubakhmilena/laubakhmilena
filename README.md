@@ -13,17 +13,18 @@
 
 ## 2. Что я сделала: браузерные игры
 
-Игры на HTML, CSS и JS. В репозиториях есть реальные скриншоты и инструкции по запуску. GitHub здесь хранит исходники, а не заменяет площадку для игры.
+Игры на HTML, CSS и JS. **Сейчас на модерации Яндекс Игр:** «Кликер 2.0», «Пылесос Пыслей» и «Детективное судоку». Остальные браузерные игры из списка сняты с публикации. В репозиториях есть реальные скриншоты и инструкции по локальному запуску.
 
 | Игра | Что сделано | Где посмотреть или запустить |
 | --- | --- | --- |
 | [Крестики Нолики Хаос](https://github.com/laubakhmilena/tic-tac-toe-chaos#readme) | Четыре режима, игра вдвоём и против бота, питомец и прогресс. | Раньше на **Яндекс Играх**, сейчас снята с публикации. Локальный запуск из GitHub. |
 | [Судоку без спешки](https://github.com/laubakhmilena/Sudoku_without_haste#readme) | Четыре варианта правил, генерация задач, заметки и продолжение партии. | Раньше на **Яндекс Играх**, сейчас снята с публикации. Локальный запуск из GitHub. |
-| [Детективное судоку](https://github.com/laubakhmilena/detective-sudoku#readme) | 12 авторских дел, улики, логический движок и генерация новых дел. | Сборка готовится к релизу. Исходники и локальный запуск на GitHub, публичный релиз не подтверждён. |
-| [Крестики-нолики: Новая Эра](https://github.com/laubakhmilena/Krestik-nolik-new-era#readme) | Локальные матчи, бот с тремя сложностями, темы и двуязычный интерфейс. | Учебный проект на GitHub, локальный запуск. |
-| [Пылесос Пыслей](https://github.com/laubakhmilena/Vacuum_cleaner#readme) | Аркада с комбо, золотыми бонусами, улучшениями и скинами. | Исходники и локальный запуск на GitHub. |
-| [JezzBall](https://github.com/laubakhmilena/JezzBall#readme) | Захват территории, главы, уровни и усиления. | Исходники и локальный запуск на GitHub. |
-| [Clicker 2.0](https://github.com/laubakhmilena/Clicker2.0#readme) · [RoboClicker](https://github.com/laubakhmilena/RoboClicker#readme) | Две отдельные сборки кликера с улучшениями и пассивным доходом. | Рабочие материалы в разработке, не публичные релизы. |
+| [Детективное судоку](https://github.com/laubakhmilena/detective-sudoku#readme) | 12 авторских дел, улики, логический движок и генерация новых дел. | **На модерации Яндекс Игр.** Локальный запуск из GitHub. |
+| [Крестики-нолики: Новая Эра](https://github.com/laubakhmilena/Krestik-nolik-new-era#readme) | Локальные матчи, бот с тремя сложностями, темы и двуязычный интерфейс. | Снята с публикации. Локальный запуск из GitHub. |
+| [Пылесос Пыслей](https://github.com/laubakhmilena/Vacuum_cleaner#readme) | Аркада с комбо, золотыми бонусами, улучшениями и скинами. | **На модерации Яндекс Игр.** Локальный запуск из GitHub. |
+| [JezzBall](https://github.com/laubakhmilena/JezzBall#readme) | Захват территории, главы, уровни и усиления. | Снята с публикации. Локальный запуск из GitHub. |
+| [Кликер 2.0](https://github.com/laubakhmilena/Clicker2.0#readme) | Кликер с роботами, улучшениями и пассивным доходом. | **На модерации Яндекс Игр.** Локальный запуск из GitHub. |
+| [RoboClicker](https://github.com/laubakhmilena/RoboClicker#readme) | Отдельная сборка кликера, не «Кликер 2.0». | Снята с публикации. Локальный запуск из GitHub. |
 
 <a href="https://github.com/laubakhmilena/tic-tac-toe-chaos#readme"><img width="46%" src="https://raw.githubusercontent.com/laubakhmilena/tic-tac-toe-chaos/main/docs/screenshots/01-main-menu.webp" alt="Крестики Нолики Хаос: стартовый экран"></a>
 <a href="https://github.com/laubakhmilena/detective-sudoku#readme"><img width="46%" src="https://raw.githubusercontent.com/laubakhmilena/detective-sudoku/main/docs/screenshots/gameplay.webp" alt="Детективное судоку: игровое поле"></a>
