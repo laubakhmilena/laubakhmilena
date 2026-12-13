@@ -45,10 +45,6 @@
 
 <a href="projects/crossroads-two-fates/README.md"><img width="66%" src="projects/crossroads-two-fates/screenshots/01-unity-menu.webp" alt="Crossroads: главное меню тестовой сборки Unity"></a>
 
-### УмЗаряд
-
-Браузерная игра с короткими головоломками. Продумала режим «Логика» и объяснения ответов. Тестовую сборку подготовили для **VK Mini Apps**; публичный запуск не подтверждён.
-
 ## 4. Blender: персонажи и окружение
 
 [Открыть портфолио Blender](https://github.com/laubakhmilena/Blender#readme)
