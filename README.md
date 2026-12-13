@@ -26,9 +26,6 @@
 | [Кликер 2.0](https://github.com/laubakhmilena/Clicker2.0#readme) | Кликер с роботами, улучшениями и пассивным доходом. | **На модерации Яндекс Игр.** Локальный запуск из GitHub. |
 | [RoboClicker](https://github.com/laubakhmilena/RoboClicker#readme) | Отдельная сборка кликера, не «Кликер 2.0». | Снята с публикации. Локальный запуск из GitHub. |
 
-<a href="https://github.com/laubakhmilena/tic-tac-toe-chaos#readme"><img width="46%" src="https://raw.githubusercontent.com/laubakhmilena/tic-tac-toe-chaos/main/docs/screenshots/01-main-menu.webp" alt="Крестики Нолики Хаос: стартовый экран"></a>
-<a href="https://github.com/laubakhmilena/detective-sudoku#readme"><img width="46%" src="https://raw.githubusercontent.com/laubakhmilena/detective-sudoku/main/docs/screenshots/gameplay.webp" alt="Детективное судоку: игровое поле"></a>
-
 ## 3. Игры в разработке
 
 ### [Oceanarium Paradise](projects/oceanarium-paradise/README.md)
