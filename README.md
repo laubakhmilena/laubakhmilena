@@ -2,6 +2,8 @@
 
 **Начинающая разработчица игр · HTML · CSS · JS · Python · Blender · Unity**
 
+[Кликер 2.0](projects/clicker/README.md) · [Детективное судоку](https://github.com/laubakhmilena/detective-sudoku#readme) · [Модели в Blender](https://github.com/laubakhmilena/Blender#readme)
+
 ## 1. Обо мне
 
 Делаю браузерные игры и 3D-модели. Знаю HTML, CSS, JS и Python. Могу разобраться в коде своих игр и внести небольшую правку. Прошла курсы по веб-разработке и Python.
