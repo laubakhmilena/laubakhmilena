@@ -18,7 +18,7 @@
 | --- | --- |
 | Отдельный промосайт; локальная Unity-сборка для проверки меню и сцены; модели персонажей и окружения в Blender на разных стадиях | Доработка моделей и анимаций, сборка лесного уровня, проверка первой главы |
 
-**Инструменты:** Blender для моделей и анимации, Unity для сцены и сборок. Промосайт — HTML/CSS/JavaScript и отдельная серверная версия на PHP/SQLite.
+**Инструменты:** Blender для моделей и анимации, Unity для сцены и сборок. Промосайт — HTML/CSS/JS и отдельная серверная версия на PHP/SQLite.
 
 [Открыть промосайт](https://laubakhmilena.github.io/crossroads-two-fates/) · [Исходники сайта](https://github.com/laubakhmilena/crossroads-two-fates#readme) · [Портфолио моделей Blender](https://github.com/laubakhmilena/Blender#readme)
 
