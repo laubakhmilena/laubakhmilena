@@ -1,4 +1,15 @@
-# Милена Лаубах · Junior Game Designer
+<h1 align="center">Лаубах Милена Руслановна</h1>
+<p align="center"><strong>Game Design · Quality Assurance · Web Development</strong></p>
+
+<p align="center">
+  <strong>Рассматриваю вакансии</strong><br>
+  Junior Game Designer<br>
+  Junior QA Engineer<br>
+  Game QA Tester<br>
+  HTML/CSS Developer
+</p>
+
+<p align="center">Telegram — <a href="https://t.me/Mtik13">@Mtik13</a></p>
 
 Проектирую головоломки, игровые режимы и системы прогрессии. Собираю браузерные прототипы и проверяю, как правила работают в партии. Сейчас развиваю два проекта — [Crossroads: Two Fates](projects/crossroads-two-fates/README.md) и [Oceanarium Paradise](projects/oceanarium-paradise/README.md).
 
