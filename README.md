@@ -110,6 +110,11 @@
   <a href="https://laubakhmilena.github.io/crossroads-two-fates/"><img src="https://raw.githubusercontent.com/laubakhmilena/crossroads-two-fates/main/screenshots/site-mobile.webp" width="190" alt="Главная страница Crossroads на телефоне"></a>
 </p>
 
+### Учебные работы
+
+- [HTML: анкета курса и семантическая страница](https://laubakhmilena.github.io/-HTML/) · [Исходники](https://github.com/laubakhmilena/-HTML)
+- [CSS: цвет и позиционирование](https://laubakhmilena.github.io/CSS-progect/) · [Исходники](https://github.com/laubakhmilena/CSS-progect)
+
 ## 3D-портфолио
 
 Использую Blender для моделей персонажей и окружения: проверяю, как читаются силуэты и материалы в игровом кадре и как модель выглядит в движении.
