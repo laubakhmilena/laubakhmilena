@@ -68,6 +68,7 @@
 | [JezzBall](https://github.com/laubakhmilena/JezzBall) · [Играть](https://laubakhmilena.github.io/JezzBall/) | Захват территории: отсекай часть поля линией, пока её не пересёк шар. |
 
 [Сборки, результаты и ограничения проверок](projects/QA.md#дополнительные-игры)
+| [Пробный РТС-проект](https://github.com/laubakhmilena/probny-rts-proekt) · [Играть](https://laubakhmilena.github.io/probny-rts-proekt/) | Учебная стратегия 6×6: добыча ресурсов, приказы рабочим и строительство казармы. В репозитории есть правила игры и отдельные скрипты C# для Unity. |
 
 ## Проекты в разработке
 
