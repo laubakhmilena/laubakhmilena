@@ -58,7 +58,12 @@
 
 ## Дополнительные игры
 
-[Судоку без спешки](https://github.com/laubakhmilena/Sudoku_without_haste) · [Крестики-нолики: Новая Эра](https://github.com/laubakhmilena/Krestik-nolik-new-era) · [Пылесос Пыслей](https://github.com/laubakhmilena/Vacuum_cleaner) · [JezzBall](https://github.com/laubakhmilena/JezzBall)
+| Игра | Кратко |
+| --- | --- |
+| [Судоку без спешки](https://github.com/laubakhmilena/Sudoku_without_haste) | Четыре режима судоку, заметки и сохранение партии. |
+| [Крестики-нолики: Новая Эра](https://github.com/laubakhmilena/Krestik-nolik-new-era) | Партии вдвоём или против бота с тремя уровнями сложности. |
+| [Пылесос Пыслей](https://github.com/laubakhmilena/Vacuum_cleaner) | Аркада с комбо: собирай полезные предметы и покупай улучшения для пылесоса. |
+| [JezzBall](https://github.com/laubakhmilena/JezzBall) | Захват территории: отсекай часть поля линией, пока её не пересёк шар. |
 
 [Сборки, результаты и ограничения проверок](projects/QA.md#дополнительные-игры)
 
