@@ -2,7 +2,7 @@
 
 **Инкрементальная игра · рабочая версия RoboClicker**
 
-[Портфолио](../../README.md) · [Исходники](https://github.com/laubakhmilena/RoboClicker) · [Сборка ZIP](https://github.com/laubakhmilena/RoboClicker/blob/main/Robo-Clicker-clean-game-2026-09-13.zip) · [Проверки](CHECKS.md)
+[Играть в браузере](https://laubakhmilena.github.io/RoboClicker/) · [Портфолио](../../README.md) · [Исходники](https://github.com/laubakhmilena/RoboClicker) · [Сборка ZIP](https://github.com/laubakhmilena/RoboClicker/blob/main/Robo-Clicker-clean-game-2026-09-13.zip) · [Проверки](CHECKS.md)
 
 Клики приносят монеты. Их можно сразу вложить в силу следующего клика или накопить на робота, который зарабатывает автоматически.
 
@@ -29,7 +29,7 @@
 
 ## Сборка и проверка
 
-HTML, CSS, JavaScript, локальное хранилище. В корне RoboClicker или распакованного архива выполните `python -m http.server 8001` и откройте `http://localhost:8001/`. Публичное демо не подтверждено.
+HTML, CSS, JavaScript, локальное хранилище. В корне RoboClicker или распакованного архива выполните `python -m http.server 8001` и откройте `http://localhost:8001/`. [Публичное демо на GitHub Pages](https://laubakhmilena.github.io/RoboClicker/) открывается без установки.
 
 Все семь файлов ZIP совпадают с Git-версиями в RoboClicker на 14.12.2026. [Clicker2.0](https://github.com/laubakhmilena/Clicker2.0) — отдельная итерация. Для параллельного запуска используйте разные порты, чтобы разделить сохранения.
 
