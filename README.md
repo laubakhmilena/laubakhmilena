@@ -2,7 +2,9 @@
 
 **Начинающая разработчица игр · HTML · CSS · JS · Python · Blender · Unity**
 
-[Кликер 2.0](projects/clicker/README.md) · [Детективное судоку](https://github.com/laubakhmilena/detective-sudoku#readme) · [Модели в Blender](https://github.com/laubakhmilena/Blender#readme)
+## Быстрые ссылки
+
+[Обо мне](#1-обо-мне) · [Браузерные игры](#2-мои-браузерные-игры) · [Игры в разработке](#3-игры-в-разработке) · [Модели Blender](#4-blender-персонажи-и-окружение) · [Остальные работы](#5-остальное)
 
 ## 1. Обо мне
 
@@ -45,7 +47,7 @@
 
 Сказочное 3D-приключение: Иван-царевич и Баба-яга смотрят на исчезновение дорог с разных сторон. Работаю над первой главой, персонажами и окружением в Blender. Сборка Unity запускается до тестового меню; полноценного прохождения главы пока нет.
 
-[Промосайт и галерея на GitHub Pages](https://laubakhmilena.github.io/crossroads-two-fates/#gallery) · [Исходники сайта](https://github.com/laubakhmilena/crossroads-two-fates)
+[Открыть сайт](https://laubakhmilena.github.io/crossroads-two-fates/) · [Галерея](https://laubakhmilena.github.io/crossroads-two-fates/#gallery) · [Исходники сайта](https://github.com/laubakhmilena/crossroads-two-fates)
 
 <a href="projects/crossroads-two-fates/README.md"><img width="66%" src="projects/crossroads-two-fates/screenshots/01-unity-menu.webp" alt="Crossroads: главное меню тестовой сборки Unity"></a>
 

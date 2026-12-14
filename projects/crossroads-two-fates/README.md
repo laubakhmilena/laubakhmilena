@@ -12,6 +12,10 @@
 
 </details>
 
+## Быстрые ссылки
+
+[Открыть сайт](https://laubakhmilena.github.io/crossroads-two-fates/) · [Исходники сайта](https://github.com/laubakhmilena/crossroads-two-fates#readme) · [Модели Blender](https://github.com/laubakhmilena/Blender/blob/main/crossroads-two-fates/README.md) · [Портфолио](../../README.md)
+
 ## Работа над проектом
 
 Начала с истории и первой развилки. Затем в Blender появились деревья и камень-указатель, а в Unity началась сборка лесной сцены. Параллельно шла работа над Избушкой, Иваном и Бабой-ягой: сравнивали ракурсы с референсами и уточняли детали и движения. На сайте рабочие модели показаны отдельно от ранних рисунков.
@@ -25,7 +29,5 @@
 | Отдельный промосайт; локальная Unity-сборка для проверки меню и сцены; модели персонажей и окружения в Blender на разных стадиях | Доработка моделей и анимаций, сборка лесного уровня, проверка первой главы |
 
 **Инструменты:** Blender для моделей и анимации, Unity для сцены и сборок. Промосайт — HTML/CSS/JS и отдельная серверная версия на PHP/SQLite.
-
-[Открыть промосайт](https://laubakhmilena.github.io/crossroads-two-fates/) · [Исходники сайта](https://github.com/laubakhmilena/crossroads-two-fates#readme) · [Портфолио моделей Blender](https://github.com/laubakhmilena/Blender#readme)
 
 Промосайт не является игровой демоверсией. Публичная Unity-сборка не подтверждена.
