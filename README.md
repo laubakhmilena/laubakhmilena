@@ -42,11 +42,11 @@
 
 ## Избранные проекты
 
-| Кадр | Игра и материалы по дизайну | Решение игрока |
+| Кадр | Игра и материалы по дизайну | Работа над проектом |
 | --- | --- | --- |
-| <img width="180" alt="План помещения" src="https://raw.githubusercontent.com/laubakhmilena/detective-sudoku/main/docs/screenshots/gameplay.webp"> | [Детективное судоку](projects/detective-sudoku/README.md) · логическая головоломка | Как совместить показания с планом помещения и определить, кто остался с жертвой? |
-| <img width="180" alt="Магазин" src="projects/clicker/screenshots/02-gameplay-upgrade.webp"> | [Робо Кликер 2.0](projects/clicker/README.md) · инкрементальная игра | Усилить клик за 85 монет или накопить 200 на первого робота? |
-| <img width="180" alt="Девять полей" src="https://raw.githubusercontent.com/laubakhmilena/tic-tac-toe-chaos/main/docs/screenshots/02-strategic-field.webp"> | [Крестики Нолики Хаос](projects/tic-tac-toe-chaos/README.md) · тактическая игра | Как построить линию, если следующий ход уберёт самый старый собственный знак? |
+| <img width="180" alt="План помещения" src="https://raw.githubusercontent.com/laubakhmilena/detective-sudoku/main/docs/screenshots/gameplay.webp"> | [Детективное судоку](projects/detective-sudoku/README.md) · логическая головоломка | Правила подсказок, 12 авторских дел и разбор пограничных случаев: когда соседняя клетка подходит под условие, а когда нет. |
+| <img width="180" alt="Магазин" src="projects/clicker/screenshots/02-gameplay-upgrade.webp"> | [Робо Кликер 2.0](projects/clicker/README.md) · инкрементальная игра | Экономика улучшений, баланс между доходом от кликов и роботов, интерфейс магазина. |
+| <img width="180" alt="Девять полей" src="https://raw.githubusercontent.com/laubakhmilena/tic-tac-toe-chaos/main/docs/screenshots/02-strategic-field.webp"> | [Крестики Нолики Хаос](projects/tic-tac-toe-chaos/README.md) · тактическая игра | Механика исчезающих знаков, режимы игры и сценарии ручной проверки. |
 
 ## Подтверждённые результаты
 
