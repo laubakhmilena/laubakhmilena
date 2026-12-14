@@ -112,7 +112,29 @@
 
 ## 3D-портфолио
 
-[Blender · учебные сцены и модели Crossroads](https://github.com/laubakhmilena/Blender). Самостоятельно собираю простые формы, работаю с материалами и светом. Для сложных моделей подбираю референсы, ставлю задачи и оцениваю силуэт и движение.
+Использую Blender для моделей персонажей и окружения: проверяю, как читаются силуэты и материалы в игровом кадре и как модель выглядит в движении.
+
+### Самостоятельные учебные работы
+
+Замок из блоков и низкополигональный лес. На этих сценах отрабатывала простые формы, материалы и свет.
+
+<p>
+  <a href="https://github.com/laubakhmilena/Blender/tree/main/%D0%97%D0%B0%D0%BC%D0%BE%D0%BA"><img width="260" src="https://raw.githubusercontent.com/laubakhmilena/Blender/main/%D0%97%D0%B0%D0%BC%D0%BE%D0%BA/%D0%A1%D0%BA%D1%80%D0%B8%D0%BD%D1%8B/%D0%A1%D0%BA%D1%80%D0%B8%D0%BD%D1%88%D0%BE%D1%82-1.png" alt="Замок из блоков"></a>
+  <a href="https://github.com/laubakhmilena/Blender/tree/main/%D0%94%D0%B5%D1%80%D0%B5%D0%B2%D1%8C%D1%8F_2"><img width="260" src="https://raw.githubusercontent.com/laubakhmilena/Blender/main/%D0%94%D0%B5%D1%80%D0%B5%D0%B2%D1%8C%D1%8F_2/%D0%A1%D0%BA%D1%80%D0%B8%D0%BD%D1%88%D0%BE%D1%82%D1%8B/%D0%94%D0%B5%D1%80%D0%B5%D0%B2%D1%8C%D1%8F_2_%D1%80%D0%B5%D0%BD%D0%B4%D0%B5%D1%80.png" alt="Низкополигональный лес"></a>
+</p>
+
+### Crossroads: модели с помощью ИИ
+
+Для сложных моделей использую Codex: подбираю референсы, ставлю задачи по форме и деталям, сравниваю ракурсы и проверяю движение. Здесь рабочие рендеры Blender, не концепты и не кадры из игры.
+
+<p>
+  <a href="https://github.com/laubakhmilena/Blender/blob/main/crossroads-two-fates/characters/ivan/README.md"><img width="260" src="https://raw.githubusercontent.com/laubakhmilena/Blender/main/crossroads-two-fates/characters/ivan/renders/ivan.webp" alt="Иван-царевич"></a>
+  <a href="https://github.com/laubakhmilena/Blender/blob/main/crossroads-two-fates/characters/wolf/README.md"><img width="260" src="https://raw.githubusercontent.com/laubakhmilena/Blender/main/crossroads-two-fates/characters/wolf/renders/wolf.webp" alt="Серый волк"></a>
+  <a href="https://github.com/laubakhmilena/Blender/blob/main/crossroads-two-fates/environment/walking-hut/README.md"><img width="260" src="https://raw.githubusercontent.com/laubakhmilena/Blender/main/crossroads-two-fates/environment/walking-hut/renders/walking-hut.webp" alt="Избушка на курьих ножках"></a>
+  <a href="https://github.com/laubakhmilena/Blender/blob/main/crossroads-two-fates/environment/autumn-tree/README.md"><img width="260" src="https://raw.githubusercontent.com/laubakhmilena/Blender/main/crossroads-two-fates/environment/autumn-tree/renders/autumn-tree.webp" alt="Осеннее дерево"></a>
+</p>
+
+[Полная галерея Blender: модели, ракурсы и пробы анимации](https://github.com/laubakhmilena/Blender#readme)
 
 ## Технологический стек
 
