@@ -2,7 +2,7 @@
 
 **Игровая экономика и прогрессия · инкрементальная игра · доступна демоверсия**
 
-[Играть](https://laubakhmilena.github.io/RoboClicker/) · [Видео](media/play.mp4) · [Экономика и графики](ECONOMY_DESIGN.md) · [Таблица баланса](BALANCE.xlsx) · [Исходники](https://github.com/laubakhmilena/RoboClicker/) · [Портфолио](../../README.md)
+[Играть](https://laubakhmilena.github.io/RoboClicker/) · [Видео](media/play.mp4) · [Экономика и графики](ECONOMY_DESIGN.md) · [Таблица баланса](BALANCE.xlsx) · [Исходники](https://github.com/laubakhmilena/RoboClicker/tree/portfolio-design) · [Портфолио](../../README.md)
 
 За 200 монет игрок может купить первого робота или дважды усилить клик. В первом случае монеты продолжают поступать без нажатий. Во втором результат зависит от того, как часто игрок нажимает на робота.
 
@@ -24,6 +24,6 @@
 
 ## Версии и проверки
 
-Основной репозиторий — [RoboClicker](https://github.com/laubakhmilena/RoboClicker/). Все семь файлов [архива с новым оформлением](https://github.com/laubakhmilena/RoboClicker/blob/main/Robo-Clicker-clean-game-2026-09-13.zip) совпали с Git-версиями в `1f43c6b`. [Clicker2.0](https://github.com/laubakhmilena/Clicker2.0) — предыдущая итерация с собственными тестами.
+Основной репозиторий — [RoboClicker](https://github.com/laubakhmilena/RoboClicker/). Все семь файлов [архива с новым оформлением](https://github.com/laubakhmilena/RoboClicker/blob/main/Robo-Clicker-clean-game-2026-09-13.zip) совпали с Git-версиями в `1f43c6b`. [Clicker2.0](https://github.com/laubakhmilena/Clicker2.0/tree/portfolio-design) — предыдущая итерация с собственными тестами.
 
 13 декабря помощник выполнил [пять сценариев и две проверки цены](CHECKS.md). 14.12.2026 в [демоверсии 9f6eaa9](https://github.com/laubakhmilena/RoboClicker/tree/portfolio-demo) после покупки за 85 из 97 осталось 12 монет. Следом удалось купить робота и увидеть рост баланса без нажатий. Скриншоты и видео относятся к этому запуску. [Условия проверки](../QA.md#робо-кликер).

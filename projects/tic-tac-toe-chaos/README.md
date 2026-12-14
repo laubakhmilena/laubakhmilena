@@ -2,7 +2,7 @@
 
 **Системный дизайн · пошаговая тактическая игра · доступна демоверсия**
 
-[Играть](https://laubakhmilena.github.io/tic-tac-toe-chaos/) · [Видео матча](media/play.mp4) · [Схемы и правила](SYSTEM_DESIGN.md) · [Исходники](https://github.com/laubakhmilena/tic-tac-toe-chaos/) · [Портфолио](../../README.md)
+[Играть](https://laubakhmilena.github.io/tic-tac-toe-chaos/) · [Видео матча](media/play.mp4) · [Схемы и правила](SYSTEM_DESIGN.md) · [Исходники](https://github.com/laubakhmilena/tic-tac-toe-chaos/tree/portfolio-design) · [Портфолио](../../README.md)
 
 В стратегическом режиме можно выиграть малое поле и одновременно отправить соперника туда, где он завершит свою линию. Я использовала знакомое правило «три в ряд» как основу для четырёх разных задач.
 

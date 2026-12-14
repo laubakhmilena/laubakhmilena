@@ -2,7 +2,7 @@
 
 **Дизайн головоломок · браузерная игра · доступна демоверсия**
 
-[Играть](https://laubakhmilena.github.io/detective-sudoku/) · [Видео партии](media/play.mp4) · [Разбор 12 дел](GAME_DESIGN.md) · [Исходники](https://github.com/laubakhmilena/detective-sudoku/) · [Портфолио](../../README.md)
+[Играть](https://laubakhmilena.github.io/detective-sudoku/) · [Видео партии](media/play.mp4) · [Разбор 12 дел](GAME_DESIGN.md) · [Исходники](https://github.com/laubakhmilena/detective-sudoku/tree/portfolio-design) · [Портфолио](../../README.md)
 
 В «Книжной лавке» у кассовой стойки есть несколько соседних мест. Стоит посадить Анну в кресло у витрины, и одна из возможных клеток Бориса отпадает. На таком взаимодействии показаний и правил поля я построила детективную головоломку.
 

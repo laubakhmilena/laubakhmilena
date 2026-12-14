@@ -41,7 +41,12 @@
 
 ## Дополнительные проекты
 
-[Судоку без спешки](https://laubakhmilena.github.io/Sudoku_without_haste/) · [Крестики-нолики: Новая Эра](https://laubakhmilena.github.io/Krestik-nolik-new-era/) · [Пылесос Пыслей](https://laubakhmilena.github.io/Vacuum_cleaner/) · [JezzBall](https://laubakhmilena.github.io/JezzBall/)
+| Проект и исходники | Что я проектировала | Демо |
+| --- | --- | --- |
+| [Судоку без спешки](https://github.com/laubakhmilena/Sudoku_without_haste/tree/portfolio-design) | Четыре варианта правил и продолжение партии с заметками | [Играть](https://laubakhmilena.github.io/Sudoku_without_haste/) |
+| [Крестики-нолики: Новая Эра](https://github.com/laubakhmilena/Krestik-nolik-new-era/tree/portfolio-design) | Серия раундов с общим счётом | [Играть](https://laubakhmilena.github.io/Krestik-nolik-new-era/) |
+| [Пылесос Пыслей](https://github.com/laubakhmilena/Vacuum_cleaner/tree/portfolio-design) | Комбо, бонусы и улучшения между раундами | [Играть](https://laubakhmilena.github.io/Vacuum_cleaner/) |
+| [JezzBall](https://github.com/laubakhmilena/JezzBall/tree/portfolio-design) | Риск при захвате территории и цена ошибки | [Играть](https://laubakhmilena.github.io/JezzBall/) |
 
 [3D-портфолио](https://github.com/laubakhmilena/Blender) — учебные сцены, модели и пробы анимации для Crossroads.
 

@@ -2,7 +2,7 @@
 
 **Нарративный дизайн · сказочное 3D-приключение · прототип меню Unity**
 
-[Портфолио](../../README.md) · [Промосайт](https://laubakhmilena.github.io/crossroads-two-fates/) · [Код сайта](https://github.com/laubakhmilena/crossroads-two-fates) · [Модели Blender](https://github.com/laubakhmilena/Blender/tree/main/crossroads-two-fates)
+[Портфолио](../../README.md) · [Промосайт](https://laubakhmilena.github.io/crossroads-two-fates/) · [Код сайта](https://github.com/laubakhmilena/crossroads-two-fates/tree/portfolio-design) · [Модели Blender](https://github.com/laubakhmilena/Blender/tree/main/crossroads-two-fates)
 
 Из леса исчезают дороги. Для Ивана-царевича потерянная дорога означает, что деревня осталась без помощи. Для Бабы-яги та же дорога связана с повреждённой печатью. Вернуть путь может быть опасно.
 
