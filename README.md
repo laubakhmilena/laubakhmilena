@@ -5,6 +5,14 @@
 
 <p align="center">Telegram — <a href="https://t.me/Mtik13">@Mtik13</a></p>
 
+## Избранные проекты
+
+| Кадр | Игра и материалы по дизайну | Работа над проектом |
+| --- | --- | --- |
+| <img width="180" alt="План помещения" src="https://raw.githubusercontent.com/laubakhmilena/detective-sudoku/main/docs/screenshots/gameplay.webp"> | [Детективное судоку](projects/detective-sudoku/README.md) · [Играть в браузере](https://laubakhmilena.github.io/detective-sudoku/) | Правила подсказок, 12 авторских дел и разбор пограничных случаев: когда соседняя клетка подходит под условие, а когда нет. |
+| <img width="180" alt="Магазин" src="projects/clicker/screenshots/02-gameplay-upgrade.webp"> | [Робо Кликер 2.0](projects/clicker/README.md) · инкрементальная игра | Экономика улучшений, баланс между доходом от кликов и роботов, интерфейс магазина. |
+| <img width="180" alt="Девять полей" src="https://raw.githubusercontent.com/laubakhmilena/tic-tac-toe-chaos/main/docs/screenshots/02-strategic-field.webp"> | [Крестики Нолики Хаос](projects/tic-tac-toe-chaos/README.md) · тактическая игра | Механика исчезающих знаков, режимы игры и сценарии ручной проверки. |
+
 ## Обо мне
 
 Разработала несколько браузерных игр на HTML, CSS и JS. Продумала правила, игровые сценарии и интерфейсы, подобрала визуальные референсы и подготовила графические материалы.
@@ -40,21 +48,13 @@
 - Работа с пользовательскими интерфейсами.
 - Адаптивная вёрстка, Flexbox и Grid.
 
-## Избранные проекты
-
-| Кадр | Игра и материалы по дизайну | Работа над проектом |
-| --- | --- | --- |
-| <img width="180" alt="План помещения" src="https://raw.githubusercontent.com/laubakhmilena/detective-sudoku/main/docs/screenshots/gameplay.webp"> | [Детективное судоку](projects/detective-sudoku/README.md) · логическая головоломка | Правила подсказок, 12 авторских дел и разбор пограничных случаев: когда соседняя клетка подходит под условие, а когда нет. |
-| <img width="180" alt="Магазин" src="projects/clicker/screenshots/02-gameplay-upgrade.webp"> | [Робо Кликер 2.0](projects/clicker/README.md) · инкрементальная игра | Экономика улучшений, баланс между доходом от кликов и роботов, интерфейс магазина. |
-| <img width="180" alt="Девять полей" src="https://raw.githubusercontent.com/laubakhmilena/tic-tac-toe-chaos/main/docs/screenshots/02-strategic-field.webp"> | [Крестики Нолики Хаос](projects/tic-tac-toe-chaos/README.md) · тактическая игра | Механика исчезающих знаков, режимы игры и сценарии ручной проверки. |
-
 ## Тестирование и качество
 
 - **Ручные проверки.** Проверила правила рассадки в «Детективном судоку», партии в «Хаосе» и покупки в «Робо Кликере». Для проверок описала шаги и ожидаемые результаты.
 - **Граничные случаи.** В [отдельной браузерной проверке «Робо Кликера»](projects/clicker/CHECKS.md) при 84 монетах улучшение не покупается, а при 85 покупка проходит.
 - **Автотесты.** Определила сценарии и ожидаемые результаты. Для написания и запуска автотестов использовала Codex. [Автотест генератора «Детективного судоку»](projects/QA.md#детективное-судоку) проверил 300 новых задач: в каждой найдено одно решение.
 
-[Сценарии, отчёты и результаты](projects/QA.md)
+[Ручной QA-кейс: «Книжная лавка»](https://github.com/laubakhmilena/detective-sudoku/blob/main/reports/manual-bookshop.md) · [Все отчёты и результаты](projects/QA.md)
 
 ## Дополнительные игры
 
