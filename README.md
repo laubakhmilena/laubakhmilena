@@ -1,45 +1,53 @@
 # Милена Лаубах · Junior Game Designer
 
-Проектирую головоломки, игровые режимы и системы прогрессии. Собираю браузерные прототипы и проверяю, как правила работают в партии. Сейчас развиваю два проекта — [Crossroads: Two Fates](projects/crossroads-two-fates/README.md) и [Oceanarium Paradise](projects/oceanarium-paradise/README.md).
+Специализируюсь на игровых механиках, системном дизайне и логических головоломках. Проектирую экономику и прогрессию браузерных игр. В «Детективном судоку» создала 12 дел, в «Робо Кликере» спроектировала переход от кликов к автоматическому доходу, в «Хаосе» связала матчи с развитием питомца.
+
+[Играть в «Детективное судоку»](https://laubakhmilena.github.io/detective-sudoku/) · [Разбор первого дела](projects/detective-sudoku/GAME_DESIGN.md) · [Написать в Telegram](https://t.me/Mtik13)
 
 ## Ключевые компетенции
 
-- **Дизайн правил.** Перевожу текстовые подсказки в проверяемые условия и разбираю пограничные случаи.
-- **Экономика и прогрессия.** Проектирую выбор между активным и пассивным доходом, задания и награды между матчами.
-- **Прототипирование и QA.** Продумываю интерфейс, прохожу сценарии вручную и задаю условия для автоматических проверок.
+- **Дизайн головоломок.** Формулирую улики, связываю их с ограничениями поля и продумываю подсказки.
+- **Экономика.** Проектирую источники и расходы валюты, сравниваю стоимость и окупаемость улучшений.
+- **Системный дизайн.** Связываю правила матча с заданиями, наградами и сохранением прогресса.
+- **Прототипирование и QA.** Собираю игровые прототипы, проверяю сценарии вручную и задаю пограничные случаи для автотестов.
 
-## Избранные проекты
+## Три флагманских проекта
 
-| Кадр | Игра и материалы по дизайну | Решение игрока |
-| --- | --- | --- |
-| <img width="180" alt="План помещения" src="https://raw.githubusercontent.com/laubakhmilena/detective-sudoku/main/docs/screenshots/gameplay.webp"> | [Детективное судоку](projects/detective-sudoku/README.md) · логическая головоломка | Как совместить показания с планом помещения и определить, кто остался с жертвой? |
-| <img width="180" alt="Магазин" src="projects/clicker/screenshots/02-gameplay-upgrade.webp"> | [Робо Кликер 2.0](projects/clicker/README.md) · инкрементальная игра | Усилить клик за 85 монет или накопить 200 на первого робота? |
-| <img width="180" alt="Девять полей" src="https://raw.githubusercontent.com/laubakhmilena/tic-tac-toe-chaos/main/docs/screenshots/02-strategic-field.webp"> | [Крестики Нолики Хаос](projects/tic-tac-toe-chaos/README.md) · тактическая игра | Как построить линию, если следующий ход уберёт самый старый собственный знак? |
+### [Детективное судоку](projects/detective-sudoku/README.md)
+
+<a href="projects/detective-sudoku/README.md"><img width="720" src="projects/detective-sudoku/media/board.jpg" alt="Книжная лавка. Показания и расстановка трёх персонажей на поле 5×5"></a>
+
+Игрок восстанавливает рассадку по показаниям и выясняет, кто остался в комнате с жертвой. В кейсе разбираю, как одна занятая строка меняет смысл следующей улики.
+
+[Играть](https://laubakhmilena.github.io/detective-sudoku/) · [Видео](projects/detective-sudoku/media/play.mp4) · [Правила и кривая сложности](projects/detective-sudoku/GAME_DESIGN.md)
+
+| [Робо Кликер 2.0](projects/clicker/README.md) | [Крестики Нолики Хаос](projects/tic-tac-toe-chaos/README.md) |
+| --- | --- |
+| ![Магазин после покупки робота](projects/clicker/media/robot.jpg) | ![Партия на девяти связанных полях](projects/tic-tac-toe-chaos/media/board.jpg) |
+| На примере бюджета в 200 монет показываю, когда выгоднее усилить клик, а когда купить робота. | Разбираю, как четыре набора правил меняют стратегию и как задания питомца связывают партии. |
+| [Играть](https://laubakhmilena.github.io/RoboClicker/) · [Видео](projects/clicker/media/play.mp4) · [Модель экономики](projects/clicker/ECONOMY_DESIGN.md) | [Играть](https://laubakhmilena.github.io/tic-tac-toe-chaos/) · [Видео](projects/tic-tac-toe-chaos/media/play.mp4) · [Схемы систем](projects/tic-tac-toe-chaos/SYSTEM_DESIGN.md) |
 
 ## Подтверждённые результаты
 
-- **12 авторских дел** с единственным решением. Автотест генератора отдельно проверил [300 новых задач](projects/QA.md#детективное-судоку).
-- **32 проверки** правил, питомца и сохранений прошли в [«Хаосе»](projects/QA.md#крестики-нолики-хаос).
-- **84 и 85 монет** дают разные исходы покупки. [Проверка границы цены](projects/clicker/CHECKS.md) в браузере.
-
-## Дополнительные игры
-
-[Судоку без спешки](https://github.com/laubakhmilena/Sudoku_without_haste) · [Крестики-нолики: Новая Эра](https://github.com/laubakhmilena/Krestik-nolik-new-era) · [Пылесос Пыслей](https://github.com/laubakhmilena/Vacuum_cleaner) · [JezzBall](https://github.com/laubakhmilena/JezzBall)
-
-[Сборки, результаты и ограничения проверок](projects/QA.md#дополнительные-игры)
+- **12 авторских дел** с единственным решением. В отдельном автопрогоне [проверены 300 задач генератора](projects/QA.md#детективное-судоку).
+- **32 из 32 автопроверок** правил, наград и сохранений [прошли в «Хаосе»](projects/QA.md#крестики-нолики-хаос).
+- **Семь браузерных игр** можно открыть без установки. [Протоколы и ограничения](projects/QA.md#демоверсии-на-github-pages).
 
 ## Проекты в разработке
 
-- [Crossroads: Two Fates](projects/crossroads-two-fates/README.md) — сюжетное 3D-приключение. В Unity собрана тестовая сцена. Первая глава и выбор пути пока описаны в сценарии.
-- [Oceanarium Paradise](projects/oceanarium-paradise/README.md) — изометрический симулятор. В прототипе можно осмотреть зал и открыть соседний участок. Заселение аквариумов в планах.
+[Crossroads: Two Fates](projects/crossroads-two-fates/README.md) — проектирую первую главу с двумя точками зрения. В Unity собрана тестовая сцена у распутья.
 
-## 3D-портфолио
+[Oceanarium Paradise](projects/oceanarium-paradise/README.md) — прорабатываю расширение океанариума. В локальном прототипе можно осмотреть зал и открыть соседние участки.
 
-[Blender · учебные сцены и модели Crossroads](https://github.com/laubakhmilena/Blender). Самостоятельно собираю простые формы, работаю с материалами и светом. Для сложных моделей подбираю референсы, ставлю задачи и оцениваю силуэт и движение.
+## Дополнительные проекты
 
-## Технологический стек
+[Судоку без спешки](https://laubakhmilena.github.io/Sudoku_without_haste/) · [Крестики-нолики: Новая Эра](https://laubakhmilena.github.io/Krestik-nolik-new-era/) · [Пылесос Пыслей](https://laubakhmilena.github.io/Vacuum_cleaner/) · [JezzBall](https://laubakhmilena.github.io/JezzBall/)
 
-HTML, CSS, JavaScript, Canvas 2D, GitHub. Базовый уровень — Unity и Blender. С помощью Codex работаю над сложной логикой, автотестами, сценами Unity и 3D-моделями. В карточках описываю свой вклад, в [отчёте](projects/QA.md) разделяю способы проверки.
+[3D-портфолио](https://github.com/laubakhmilena/Blender) — учебные сцены, модели и пробы анимации для Crossroads.
+
+## Инструменты и технологии
+
+Работаю с HTML, CSS, JavaScript, Canvas 2D и GitHub. Осваиваю Unity и Blender. С помощью Codex реализую сложную логику, готовлю автотесты и 3D-материалы. В [отчёте](projects/QA.md) разделяю личные проверки, автоматические прогоны и работу помощника.
 
 ## Контакты
 
