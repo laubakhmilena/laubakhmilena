@@ -66,9 +66,9 @@
 | [Крестики-нолики: Новая Эра](https://github.com/laubakhmilena/Krestik-nolik-new-era) · [Играть](https://laubakhmilena.github.io/Krestik-nolik-new-era/) | Партии вдвоём или против бота с тремя уровнями сложности. |
 | [Пылесос Пыслей](https://github.com/laubakhmilena/Vacuum_cleaner) · [Играть](https://laubakhmilena.github.io/Vacuum_cleaner/) | Аркада с комбо: собирай полезные предметы и покупай улучшения для пылесоса. |
 | [JezzBall](https://github.com/laubakhmilena/JezzBall) · [Играть](https://laubakhmilena.github.io/JezzBall/) | Захват территории: отсекай часть поля линией, пока её не пересёк шар. |
+| [Пробный РТС-проект](https://github.com/laubakhmilena/probny-rts-proekt) · [Играть](https://laubakhmilena.github.io/probny-rts-proekt/) | Учебная стратегия 6×6: добыча ресурсов, приказы рабочим и строительство казармы. В репозитории есть правила игры и отдельные скрипты C# для Unity. |
 
 [Сборки, результаты и ограничения проверок](projects/QA.md#дополнительные-игры)
-| [Пробный РТС-проект](https://github.com/laubakhmilena/probny-rts-proekt) · [Играть](https://laubakhmilena.github.io/probny-rts-proekt/) | Учебная стратегия 6×6: добыча ресурсов, приказы рабочим и строительство казармы. В репозитории есть правила игры и отдельные скрипты C# для Unity. |
 
 ## Проекты в разработке
 
