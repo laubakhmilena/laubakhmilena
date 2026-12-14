@@ -67,6 +67,19 @@
 - [Crossroads: Two Fates](projects/crossroads-two-fates/README.md) — сюжетное 3D-приключение. В Unity собрана тестовая сцена. Первая глава и выбор пути пока описаны в сценарии.
 - [Oceanarium Paradise](projects/oceanarium-paradise/README.md) — изометрический симулятор. В прототипе можно осмотреть зал и открыть соседний участок. Заселение аквариумов в планах.
 
+## Веб-разработка
+
+### Crossroads: Two Fates — сайт игры
+
+Адаптивный сайт с галереей моделей и дневником разработки. Онлайн-версия использует HTML, CSS и JS; в локальной версии есть панель редактирования дневника на PHP и SQLite.
+
+[Открыть сайт](https://laubakhmilena.github.io/crossroads-two-fates/) · [Исходники и инструкция запуска](https://github.com/laubakhmilena/crossroads-two-fates#readme)
+
+<p>
+  <a href="https://laubakhmilena.github.io/crossroads-two-fates/#portfolio"><img src="https://raw.githubusercontent.com/laubakhmilena/crossroads-two-fates/main/screenshots/site-portfolio-desktop.webp" width="550" alt="Раздел портфолио Crossroads на компьютере"></a>
+  <a href="https://laubakhmilena.github.io/crossroads-two-fates/"><img src="https://raw.githubusercontent.com/laubakhmilena/crossroads-two-fates/main/screenshots/site-mobile.webp" width="190" alt="Главная страница Crossroads на телефоне"></a>
+</p>
+
 ## 3D-портфолио
 
 [Blender · учебные сцены и модели Crossroads](https://github.com/laubakhmilena/Blender). Самостоятельно собираю простые формы, работаю с материалами и светом. Для сложных моделей подбираю референсы, ставлю задачи и оцениваю силуэт и движение.
