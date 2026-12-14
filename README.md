@@ -1,7 +1,7 @@
 <h1 align="center">Лаубах Милена Руслановна</h1>
 <p align="center"><strong>Game Design · Quality Assurance · Web Development</strong></p>
 
-<p align="center"><strong>Рассматриваю вакансии:</strong> Junior Game Designer · Junior QA Engineer · Game QA Tester · HTML/CSS Developer</p>
+<p align="center"><strong>Рассматриваю вакансии:</strong> Junior Game Designer · Game QA Tester · Junior QA Engineer · HTML/CSS Developer</p>
 
 <p align="center">Telegram — <a href="https://t.me/Mtik13">@Mtik13</a></p>
 
