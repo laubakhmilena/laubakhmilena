@@ -7,11 +7,13 @@
 
 ## Избранные проекты
 
+Браузерные демо открываются без скачивания и регистрации. Это версии на GitHub Pages, не релизы в Яндекс Играх.
+
 | Кадр | Игра и материалы по дизайну | Работа над проектом |
 | --- | --- | --- |
 | <img width="180" alt="План помещения" src="https://raw.githubusercontent.com/laubakhmilena/detective-sudoku/main/docs/screenshots/gameplay.webp"> | [Детективное судоку](projects/detective-sudoku/README.md) · [Играть в браузере](https://laubakhmilena.github.io/detective-sudoku/) | Правила подсказок, 12 авторских дел и разбор пограничных случаев: когда соседняя клетка подходит под условие, а когда нет. |
-| <img width="180" alt="Магазин" src="projects/clicker/screenshots/02-gameplay-upgrade.webp"> | [Робо Кликер 2.0](projects/clicker/README.md) · инкрементальная игра | Экономика улучшений, баланс между доходом от кликов и роботов, интерфейс магазина. |
-| <img width="180" alt="Девять полей" src="https://raw.githubusercontent.com/laubakhmilena/tic-tac-toe-chaos/main/docs/screenshots/02-strategic-field.webp"> | [Крестики Нолики Хаос](projects/tic-tac-toe-chaos/README.md) · тактическая игра | Механика исчезающих знаков, режимы игры и сценарии ручной проверки. |
+| <img width="180" alt="Магазин" src="projects/clicker/screenshots/02-gameplay-upgrade.webp"> | [Робо Кликер 2.0](projects/clicker/README.md) · [Играть](https://laubakhmilena.github.io/RoboClicker/) | Экономика улучшений, баланс между доходом от кликов и роботов, интерфейс магазина. |
+| <img width="180" alt="Девять полей" src="https://raw.githubusercontent.com/laubakhmilena/tic-tac-toe-chaos/main/docs/screenshots/02-strategic-field.webp"> | [Крестики Нолики Хаос](projects/tic-tac-toe-chaos/README.md) · [Играть](https://laubakhmilena.github.io/tic-tac-toe-chaos/) | Механика исчезающих знаков, режимы игры и сценарии ручной проверки. |
 
 ## Обо мне
 
@@ -60,10 +62,10 @@
 
 | Игра | Кратко |
 | --- | --- |
-| [Судоку без спешки](https://github.com/laubakhmilena/Sudoku_without_haste) | Четыре режима судоку, заметки и сохранение партии. |
-| [Крестики-нолики: Новая Эра](https://github.com/laubakhmilena/Krestik-nolik-new-era) | Партии вдвоём или против бота с тремя уровнями сложности. |
-| [Пылесос Пыслей](https://github.com/laubakhmilena/Vacuum_cleaner) | Аркада с комбо: собирай полезные предметы и покупай улучшения для пылесоса. |
-| [JezzBall](https://github.com/laubakhmilena/JezzBall) | Захват территории: отсекай часть поля линией, пока её не пересёк шар. |
+| [Судоку без спешки](https://github.com/laubakhmilena/Sudoku_without_haste) · [Играть](https://laubakhmilena.github.io/Sudoku_without_haste/) | Четыре режима судоку, заметки и сохранение партии. |
+| [Крестики-нолики: Новая Эра](https://github.com/laubakhmilena/Krestik-nolik-new-era) · [Играть](https://laubakhmilena.github.io/Krestik-nolik-new-era/) | Партии вдвоём или против бота с тремя уровнями сложности. |
+| [Пылесос Пыслей](https://github.com/laubakhmilena/Vacuum_cleaner) · [Играть](https://laubakhmilena.github.io/Vacuum_cleaner/) | Аркада с комбо: собирай полезные предметы и покупай улучшения для пылесоса. |
+| [JezzBall](https://github.com/laubakhmilena/JezzBall) · [Играть](https://laubakhmilena.github.io/JezzBall/) | Захват территории: отсекай часть поля линией, пока её не пересёк шар. |
 
 [Сборки, результаты и ограничения проверок](projects/QA.md#дополнительные-игры)
 
